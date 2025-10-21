@@ -63,16 +63,10 @@ for(let i = 0; i<motoGP.length; i++){
     }
 }
     
-
-console.log(Italy);
-console.log(UK);
 overall["Italy"] = Italy
 overall["UK"] = UK
-console.log(overall);
+// console.log(Italy);
+// console.log(UK);
+// console.log(overall);
 
-// console.log(`
-// { 
-//  Italy : ${Italy}
-// ,
-//  UK : ${UK}
-// }`);
+console.log(JSON.stringify(overall, null, 2));
